@@ -1,0 +1,20 @@
+{
+  "name": "crud-mern-automation-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regressionChromium": "npx playwright test --project=chromium",
+    "regressionMobileSafari": "npx playwright test tests --project=MobileSafari",
+    "apiTests": "npx playwright test tests/API_test_cases --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "allure-playwright": "^3.3.3"
+  }
+}

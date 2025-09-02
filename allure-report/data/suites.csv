@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","125","Invalid login returns status 400","chromium","Tue Sep 02 09:01:21 EEST 2025","passed","Tue Sep 02 09:01:21 EEST 2025","","API test cases","",""
+"","14921","E2E CRUD test","chromium","Tue Sep 02 09:00:17 EEST 2025","passed","Tue Sep 02 09:00:32 EEST 2025","","CRUD test cases","",""
+"","1927","Fail on purpose","chromium","Tue Sep 02 09:00:38 EEST 2025","failed","Tue Sep 02 09:00:39 EEST 2025","","Login test cases","",""
+"","1511","Valid Login","chromium","Tue Sep 02 09:00:43 EEST 2025","passed","Tue Sep 02 09:00:45 EEST 2025","","Login test cases","",""
+"","128","Valid login returns token and status 201","chromium","Tue Sep 02 09:01:21 EEST 2025","passed","Tue Sep 02 09:01:21 EEST 2025","","API test cases","",""
+"","12725","E2E CRUD test skip UI login using API","chromium","Tue Sep 02 09:01:08 EEST 2025","passed","Tue Sep 02 09:01:20 EEST 2025","","API test cases","",""
+"","1836","Invalid Login","chromium","Tue Sep 02 09:00:41 EEST 2025","passed","Tue Sep 02 09:00:43 EEST 2025","","Login test cases","",""
